@@ -6,8 +6,6 @@ This is a list of environment variables and the syntax which the thrash-protect 
 
 ```THRASH_PROTECT_CMD_WHITELIST``` This is a space separated list of commands that should not be frozen
 
-```THRASH_PROTECT_CMD_BLACKLIST``` TBD
-
 ```THRASH_PROTECT_LOG_USER_DATA_ON_FREEZE``` This variable, when set to 1, will log process details on freezing. else it only logs date, pid and frozen pid list (default is 0)
 
 ```THRASH_PROTECT_LOG_USER_DATA_ON_UNFREEZE``` This variable, when set to 1, will log process details on unfreezing. else it only logs date, pid and frozen pid list (default is 1)
